@@ -1,0 +1,14 @@
+{
+  "short_name": "FNF Packer",
+  "name": "FNF Packer (Player Atlas)",
+  "icons": [
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ],
+  "start_url": "./index.html",
+  "background_color": "#060c18",
+  "display": "standalone",
+  "scope": "./",
+  "theme_color": "#0a1426",
+  "description": "Crea spritemaps (texture atlas) y Animation.json para personajes de FNF V-Slice y P-Slice, por frames o por partes del cuerpo."
+}
